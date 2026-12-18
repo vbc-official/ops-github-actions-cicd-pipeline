@@ -1,0 +1,17 @@
+{
+  "name": "ops-github-actions-cicd-pipeline",
+  "displayName": "Xây dựng đường ống CI/CD tự động kiểm thử và triển khai trên GitHub Actions",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ops-github-actions-cicd-pipeline",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Xây dựng đường ống CI/CD tự động kiểm thử và triển khai trên GitHub Actions - Thiết kế workflow GitHub Actions chuẩn mực cho quy trình CI | AI Skill Cloud DevOps & Bảo mật",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ops-github-actions-cicd-pipeline cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ops-github-actions-cicd-pipeline"
+  ]
+}
